@@ -1,0 +1,7 @@
+{
+  "package": "regretevator-script-win64",
+  "target": "Regretevator",
+  "version": "v2.6.3",
+  "arch": "x86_64",
+  "salt": "4190a5"
+}
