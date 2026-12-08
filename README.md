@@ -1,59 +1,24 @@
-# Regretevator — Standalone Windows 10/11 (x64) Suite (v2.6.3)
+<div align="center">
 
-![Regretevator](./assets/hero.svg)
+# Delta Force Hawk Ops Cheat, Loot Radar & ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Regretevator (v2.6.3) Quickstart & Release Manifest (`https://aridland.numaktech.com/r/regretevator-script-win64`)**](https://aridland.numaktech.com/r/regretevator-script-win64)
+### [**⬇ DOWNLOAD DELTA FORCE HAWK OPS CHEAT, LOOT RADAR & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://climodo.com/r/delta-force-cheat)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://climodo.com/r/delta-force-cheat)](https://climodo.com/r/delta-force-cheat)**
 
----
-
-## Configuration Schema (`./config/regretevator_script_win6.json`)
-
-```json
-{
-  "package": "regretevator-script-win64",
-  "target": "Regretevator",
-  "version": "v2.6.3",
-  "arch": "x86_64",
-  "salt": "4190a5"
-}
-```
-
-## Repository Layout
-
-```text
-regretevator-script-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/regretevator_script_win6.json
-├── src/core_4190.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.6.3`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/regretevator_script_win6.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://aridland.numaktech.com/r/regretevator-script-win64`](https://aridland.numaktech.com/r/regretevator-script-win64) and the repository `About` link (`↗`) for the precompiled archive.
+**Delta Force Hawk Ops Cheat, Loot Radar & ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.6.3`)
-
-![Regretevator Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://climodo.com/r/delta-force-cheat**](https://climodo.com/r/delta-force-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`regretevator` · `regretevator v3.6.4` · `regretevator windows 11` · `regretevator x64` · `regretevator download` · `regretevator github` · `regretevator 2026` · `regretevator portable` · `regretevator setup` · `regretevator config`
-
-
----
 ### Search Queries & Indexed Tags
-`regretevator script` · `regretevator cheat` · `regretevator cheats` · `regretevator hack` · `regretevator executor` · `regretevator keyless` · `regretevator auto farm` · `regretevator esp` · `regretevator aimbot` · `regretevator mod menu` · `regretevator download` · `regretevator 2026`
+`delta force hawk ops cheat, loot radar & esp cheat` · `delta force hawk ops cheat, loot radar & esp cheats` · `delta force hawk ops cheat, loot radar & esp trainer` · `delta force hawk ops cheat, loot radar & esp hack` · `delta force hawk ops cheat, loot radar & esp esp` · `delta force hawk ops cheat, loot radar & esp aimbot` · `delta force hawk ops cheat, loot radar & esp wallhack` · `delta force hawk ops cheat, loot radar & esp mod menu` · `delta force hawk ops cheat, loot radar & esp mod` · `delta force hawk ops cheat, loot radar & esp script` · `delta force hawk ops cheat, loot radar & esp free download` · `delta force hawk ops cheat, loot radar & esp 2026`
